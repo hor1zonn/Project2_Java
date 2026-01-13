@@ -25,7 +25,7 @@ Creating a new entry in the database. Status **201 Created**:
 ### 3. Read All Products (GET)
 
 Retrieving the list of all products from the database:
-![Read All](images/db.png)
+![Read All](images/12.jpg)
 
 ### 4. Read Single Product (GET by ID)
 
